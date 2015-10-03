@@ -1,11 +1,11 @@
-**Magnum** is a java app for GWAS pathway and network analysis. This is the GitHub repository for the **command-line tool**, there is a separate repository for the [app with a graphical user interface](https://github.com/marbach/magnum-app). 
+**Magnum** is a java app for GWAS pathway and network analysis. This is the GitHub repository for the **command-line tool**, there is a [separate repository](https://github.com/marbach/magnum-app) for the app. 
 
 **Reference**
 * Cell type-specific regulatory circuits reveal variable modular perturbations across complex diseases. 
 Marbach D, Lamparter D, Quon G, Kellis M, Kutalik Z, and Bergmann S. 
 *Submitted.*
 
-**Web site**
+**Website**
 * [regulatorycircuits.org](http://regulatorycircuits.org)
 
 **GitHub repositories**
@@ -16,10 +16,25 @@ Marbach D, Lamparter D, Quon G, Kellis M, Kutalik Z, and Bergmann S.
 * Network connectivity enrichment analysis
 * Compute network properties: diffusion kernels, shortest path lengths, clustering coefficients
 * Perform network operations: union
-
 Magnum is under active development, more features are currently being added.
 
-**Support
+**License**
+* [[MIT license (free, open-source) | License]]
+
+**Author**
+* [Daniel Marbach](http://danielmarbach.com)
+
+**Advisor**
+* [Sven Bergmann](http://www.unil.ch/dgm/en/home/menuinst/research-groups/sven-bergmann.html)
+
+**Affiliations**
+* University of Lausanne, Department of Medical Genetics
+* Swiss Institute of Bioinformatics
+
+**Extramural funding**
+* SystemsX.ch (SysGenetiX project)
+
+**Support**
 
 ![UNIL logo](https://github.com/marbach/gpdream/blob/master/wiki/images/unil_logo.png)
 ![SIB logo](https://github.com/marbach/gpdream/blob/master/wiki/images/sib_logo.png)
@@ -27,3 +42,4 @@ Magnum is under active development, more features are currently being added.
 ![Broad logo](https://github.com/marbach/gpdream/blob/master/wiki/images/broad_logo.png) `  `
 ![MIT logo](https://github.com/marbach/gpdream/blob/master/wiki/images/mit_logo.png) `  `
 
+Copyright (c) 2015 Daniel Marbach
