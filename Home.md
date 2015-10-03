@@ -44,6 +44,3 @@ Magnum is under active development, more features are currently being added.
 
 ![Broad logo](https://github.com/marbach/gpdream/blob/master/wiki/images/broad_logo.png) `  `
 ![MIT logo](https://github.com/marbach/gpdream/blob/master/wiki/images/mit_logo.png) `  `
-
-***
-Copyright (c) 2015 Daniel Marbach
