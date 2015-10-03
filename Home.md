@@ -17,12 +17,12 @@
 Magnum is under active development, more features are currently being added.
 
 **Help**
-* [[Help]]
-* [[FAQ]]
-* [[Contact]]
+* [Help](http://regulatorycircuits.org/help/)
+* [FAQ](https://github.com/marbach/magnum-app/wiki/FAQ)
+* [Contact](http://regulatorycircuits.org/contact/)
 
 **License**
-* [[MIT license (free, open-source) | License]]
+* [MIT license (free, open-source)](https://github.com/marbach/magnum-app/wiki/License)
 
 **Author**
 * [Daniel Marbach](http://danielmarbach.com)
