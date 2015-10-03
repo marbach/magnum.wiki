@@ -14,6 +14,7 @@
 * Network connectivity enrichment analysis
 * Compute network properties: diffusion kernels, shortest path lengths, clustering coefficients
 * Perform network operations: union
+
 Magnum is under active development, more features are currently being added.
 
 **Help**
