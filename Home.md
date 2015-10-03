@@ -6,9 +6,9 @@
 **Reference**
 * Marbach D, Lamparter D, Quon G, Kellis M, Kutalik Z, and Bergmann S. Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases. Submitted (preprint available upon request).
 
-**GitHub repositories**
-* [Magnum app](https://github.com/marbach/magnum-app)
-* [Magnum command-line tool](https://github.com/marbach/magnum)
+**GitHub**
+* Magnum app: [Wiki](https://github.com/marbach/magnum-app/wiki/), [Repository](https://github.com/marbach/magnum-app)
+* Magnum command-line tool: [Wiki](https://github.com/marbach/magnum/wiki/), [Repository](https://github.com/marbach/magnum)
 
 **Features**
 * Network connectivity enrichment analysis
